@@ -1,0 +1,6 @@
+# MATLAB editor and generated files
+*.asv
+*.m~
+
+# Demo artifacts are reproducible and should not be committed.
+examples/output/
